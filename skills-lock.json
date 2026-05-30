@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "skills": {
+    "agent-onboarding": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/agent-onboarding/SKILL.md",
+      "computedHash": "34d0768df15bfe6a3b471bad3b6962827dc77df8744fe4509ecbe9c36d47a9f1"
+    },
+    "brd-browser-debug": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/brd-browser-debug/SKILL.md",
+      "computedHash": "8c39e44336a40b7b9eb24eea3fb8f923c2c6f4ffb17c838bfccc80799d3c758f"
+    },
+    "bright-data-best-practices": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/bright-data-best-practices/SKILL.md",
+      "computedHash": "9808437e08492efdd59948b5daf5cfee302b00dc3c432083170fb4dd54992f0d"
+    },
+    "bright-data-mcp": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/bright-data-mcp/SKILL.md",
+      "computedHash": "4c8bae0bae93b5b062633f06f9fb919ab6d31287a43ce844d8717c4bd6bd6759"
+    },
+    "brightdata-cli": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/brightdata-cli/SKILL.md",
+      "computedHash": "28c11b7ff2db9a1b6c1d184123dc7189eef1a707474df965e7216e489e10ca03"
+    },
+    "brightdata-proxy": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/proxy/SKILL.md",
+      "computedHash": "6df34b3e1f7e0e7266d29293dd3eccae6cf6cb60372f57b948de6cfba68180dc"
+    },
+    "brightdata-sdk": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/python-sdk-best-practices/SKILL.md",
+      "computedHash": "ef3f4b717892a15fd1e515e7f14be41f271025e8e776d996cbdd09fa6dbd1aad"
+    },
+    "competitive-intel": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/competitive-intel/SKILL.md",
+      "computedHash": "b8c7f2628fbc396bd45e738b347a581d2486aecaa51d299098446f29de8ea29a"
+    },
+    "data-feeds": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/data-feeds/SKILL.md",
+      "computedHash": "f23c1803ac9915886c48393fd89fd6c3bd8f65c7bf66925ba5c4a7f34eba6865"
+    },
+    "design-mirror": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/design-mirror/SKILL.md",
+      "computedHash": "af1c2ae844f6cfb437750f419c07cc1a50bcb2fcbc7552b51eb535b50a8ecd0d"
+    },
+    "scrape": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/scrape/SKILL.md",
+      "computedHash": "265712feebdd22275af2a22e98a6636ea496464a8d3e0db081a439966db3067b"
+    },
+    "scraper-builder": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/scraper-builder/SKILL.md",
+      "computedHash": "06239dd031fd2719b20b2428c24cbf571dce1e499a7c5d8af3e4ab3e02f8fb05"
+    },
+    "scraper-studio": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/scraper-studio/SKILL.md",
+      "computedHash": "bbf4b8537b0d822cf3a32f707721f212ba04c0fcd279d2045deaed5dc433d54c"
+    },
+    "search": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/search/SKILL.md",
+      "computedHash": "4d1592e91da2f71b22ea814f39d9de05776309cd88d0b8f7c1ae2122efdf85da"
+    },
+    "seo-audit": {
+      "source": "brightdata/skills",
+      "sourceType": "github",
+      "skillPath": "skills/seo-audit/SKILL.md",
+      "computedHash": "5222d265217726a74beffe15e499745b85583635d9811ca98ac5646224756f95"
+    }
+  }
+}
